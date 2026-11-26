@@ -1,6 +1,6 @@
 # Installation and agents
 
-Each teammate runs the installer under their own account. Start with an ARM64 Mac or Linux machine, a signed-in Codex or Claude Code installation, and Git, curl and uv on PATH. The runtime uses CPython 3.12 with SQLite 3.42 or newer. uv can obtain a compatible Python interpreter when needed.
+Each teammate runs the installer under their own account. Start with an ARM64 Mac or Linux machine, a signed-in Codex or Claude Code installation, and Git and curl on PATH. The installer downloads a checksum-verified copy of uv if needed. The runtime uses CPython 3.12 with SQLite 3.42 or newer. uv can obtain a compatible Python interpreter when needed.
 
 ```sh
 curl -fsSL https://github.com/mikegorelikoff/unaware/releases/latest/download/install.sh | sh

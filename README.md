@@ -9,7 +9,7 @@
 
 ## Quickstart
 
-On Apple silicon or ARM64 Linux, install Git, curl and [uv](https://docs.astral.sh/uv/getting-started/installation/), then run:
+On Apple silicon or ARM64 Linux, with Git and curl installed, run:
 
 ```sh
 curl -fsSL https://github.com/mikegorelikoff/unaware/releases/latest/download/install.sh | sh
@@ -25,7 +25,7 @@ When the agent replies **SOFTWARE FACTORY ONLINE — Awaiting objective.**, try 
 
 > Create a rectangle area function for integer inputs. Verify that 3 × 4 gives 12 and 0 × 9 gives 0. Show me the candidate and the verification results.
 
-[Walk through your first run](guide/getting-started.md) · [Browse the guide](guide/README.md)
+[Walk through your first run](guide/getting-started.md) · [Browse the Wiki](https://github.com/mikegorelikoff/unaware/wiki)
 
 ## How it works
 
