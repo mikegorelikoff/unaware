@@ -26,6 +26,12 @@ Type into **Search runs**, **Search agents** or **Search merge queue** in the li
 
 For example, open Agents and choose an observed failure state and the provider you want to investigate. The menus offer values present in the current project. Each selected value has a removable chip. **Clear filters** removes the list facets and search text. In Runs, an exact Stage selection changes the preset to **All** so the preset does not hide matching work. Save the view to restore its search, sort and facets later. The URL also retains the selected view.
 
+## Track work on a board
+
+Open **Runs** or **Agents** and choose **Board**. Follow work across Queued, Running, Verifying, Blocked and Done. Additional recorded states appear when present. The same search, filters and sort apply to both layouts. Choose a run title to inspect its history, or select a linked task to open its evidence. Provider initials identify assigned workers. The runtime moves cards when it records a state transition.
+
+![Factory work distributed across five recorded workflow stages](../assets/workspace-board.png)
+
 ## Inspect a task
 
 Open a task from its run, agent assignment or task metrics. The task opens on its own page inside the fixed workspace frame. Its local address uses `/tasks/<run-id>/<task-id>`. Copy the full URL to reopen the task directly. Browser Back and Forward restore the preceding view, and **Back to run** opens its parent run. Start with the assigned file and current result. Review the visible change, its baseline and candidate evidence, then follow the ordered attempts. The factory records the provider, model and outcome when observed. A failed check can lead to a repair against the same acceptance criteria. Use the verification receipt and Git identity to locate the exact candidate. Missing or withheld file previews are labeled.

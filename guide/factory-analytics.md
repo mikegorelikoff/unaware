@@ -14,13 +14,15 @@ Use **Analytics** in the sidebar to investigate the current project. Start in Ov
 
 ## Set the scope
 
-On narrow screens open **Page controls** in the pinned header to reach the project run and period selectors. The period picker offers **All history**, **Last 7 days**, **Last 30 days**, **Last 90 days** and **Custom dates…**. Custom ranges include both endpoints. Dates use UTC. The URL preserves the selected period when you reload or share a local view. A local link opens against that machine's running project.
+On narrow screens open **Page controls** in the pinned header to reach the project run and period selectors. Open the period button to see the calendar and the **All history**, **Last 7 days**, **Last 30 days** and **Last 90 days** presets. To set a custom range, click its first and last calendar days, then choose **Apply dates**. Selecting one day and applying sets a one-day window. Use the month and year controls for older dates, or focus a day and move with the arrow keys. **Today** selects the current UTC day. Escape discards the draft. Custom ranges include both endpoints. Dates use UTC. The URL preserves the selected period when you reload or share a local view. A local link opens against that machine's running project.
 
 Attempt counts and token usage follow the dispatch date. Verified-attempt counts follow completion time. An attempt can finish inside the selected dates after starting earlier. When an attempt ends after the window, its eventual token and cost receipt stays outside that window. Application verification uses the check's recorded timestamp. Select All history to include older records without timestamps. Cards labeled **current** show the latest observed task or queue state.
 
+![Selecting an inclusive UTC date range in the workspace calendar](../assets/workspace-calendar.png)
+
 ## Switch between charts and tables
 
-Each indicator has its own **Value**, **Graph** and **Table** controls. Switch the individual card to inspect the observations that produced its figure. For coverage, the breakdown counts measured and missing eligible attempts. For median cost, it lists the qualifying runs or tasks and their observed USD amounts. Use the card’s filter to isolate rows while the other indicators keep their own views. In a numeric breakdown, the graph and table use the same rows and section filter. Choose the graph measure to compare attempts, seconds, tokens or USD. Open the table for complete labels, keyboard sorting and task links. Large graphs include page controls.
+Open an indicator’s view menu to choose **Value**, **Graph** or **Table**. The figure remains visible and only that card changes. Choose **View observations** for the detailed rows behind it. For coverage, the breakdown counts measured and missing eligible attempts. For median cost, it lists the qualifying runs or tasks and their observed USD amounts. For a longer list, the observation dialog offers a row filter. Other indicators keep their own views. In a numeric breakdown, the graph and table use the same rows and section filter. Choose the graph measure to compare attempts, seconds, tokens or USD. Open the table for complete labels, keyboard sorting and task links. Large graphs include page controls.
 
 ## Understand usage and cost
 
