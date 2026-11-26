@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 190" role="img" aria-labelledby="title desc">
+  <title id="title">unaware</title>
+  <desc id="desc">Three paths branch from an objective and join at a verified result.</desc>
+  <rect width="1000" height="190" rx="14" fill="#112123"/>
+  <g fill="none" stroke="#82ddba" stroke-width="4" stroke-linecap="round">
+    <path d="M63 95h18c20 0 18-35 38-35h11m-49 35h49m-49 0c20 0 18 35 38 35h11m0-70h6c23 0 17 35 40 35h18m-64 0h64m-64 35h6c23 0 17-35 40-35"/>
+  </g>
+  <g fill="#82ddba"><circle cx="63" cy="95" r="7"/><circle cx="130" cy="60" r="7"/><circle cx="130" cy="95" r="7"/><circle cx="130" cy="130" r="7"/><circle cx="194" cy="95" r="7"/></g>
+  <text x="240" y="113" fill="#f2faf4" font-family="system-ui, sans-serif" font-size="75" font-weight="700" letter-spacing="-4">unaware</text>
+  <text x="246" y="147" fill="#b0cfc4" font-family="system-ui, sans-serif" font-size="19">Durable engineering runs for coding agents</text>
+</svg>
