@@ -8,6 +8,10 @@ The installer downloads a release from the public repository. Each teammate runs
 
 The packaged targets are macOS on Apple silicon and ARM64 Linux. Check your machine with `uname -sm`. On Linux, SQLite must be at least 3.42 in the Python interpreter selected by uv.
 
+### Why does a chart show no cost or no historical values?
+
+Open Usage & cost and check the coverage. A worker may report tokens without a price. An older check may have no recorded date and appear only in All history. A run that currently has queued work can still have zero observed attempts during a past window. [Metric definitions and date windows](factory-analytics.md)
+
 ### My agent does not recognize the skill
 
 Start a new session after installation. Ask for `software-factory` by its full name. If installation reported an existing skill at the destination, inspect the reported path and identify who manages it before replacing anything.
@@ -32,8 +36,8 @@ The IDs in the worked example belong to its original repository. Copy the base a
 
 ### Can I ask for a whole application?
 
-Describe the behavior as independent scenarios and ask the host which checks it can run on your platform. The macOS stateful application profile can build a supported standard-library Python zipapp and run a sequence of requests against the same private SQLite database. In one exercised order application, a sale, a reversal and a zero change left balances of 36, 24 and 24. A different build system or an external service needs its own supported check. Ask the host to identify any uncovered criteria before acceptance.
+Yes. Choose New objective and describe the behavior. For a personal board, include adding tasks, marking them complete and retaining them after reload. For a shared service, include what a second client should observe. The planner records its chosen stack, alternatives and acceptance scenario. The browser profile can ship an offline React or plain browser app, and the macOS WSGI/SQLite verifier checks persistent services. A successful delivery includes an application archive, launch instructions and an exact-tree receipt. [Supported profiles and launch instructions](operator-workspace.md)
 
 ### How autonomous is it?
 
-For admitted work the controller can schedule workers, check candidates, retain evidence and survive a chat interruption. An operator supplies the objective and acceptance criteria. If a required check is unavailable or a provider's effect is uncertain, inspect the blocker. Integration needs separate authorization.
+For admitted work the controller can schedule workers, check candidates, retain evidence and survive a chat interruption. You can supply an ordinary product objective. The installed workspace planner proposes an observable acceptance scenario before dispatch. If a required check is unavailable or a provider's effect is uncertain, inspect the blocker. An authorized loopback Gitea integration can publish a candidate and merge automatically after independent CI and review. Open Merge queue for the actual decision and landed revision.

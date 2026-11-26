@@ -20,6 +20,22 @@ Choose **New objective** in Runs. Describe what someone should be able to do. A 
 
 Follow the objective from planning through implementation, verification and delivery. Open the run for the selected stack, alternatives, observed attempts and evidence. In Agents, inspect the provider, assigned path, lifecycle and last checkpoint. A queued job may have no active worker yet. A missing observation is displayed as unavailable.
 
+## Find and save a working set
+
+Type into **Search runs**, **Search agents** or **Search merge queue** in the list toolbar. On a phone, the search field occupies the full row above the filters. In Runs, combine **Stage** and **Provider**. Agents has **State** and **Provider**. Merge queue has **State** and **Target**. Select several values in one menu to match any of them. Selections across menus and the search text must all match.
+
+For example, open Agents and choose an observed failure state and the provider you want to investigate. The menus offer values present in the current project. Each selected value has a removable chip. **Clear filters** removes the list facets and search text. In Runs, an exact Stage selection changes the preset to **All** so the preset does not hide matching work. Save the view to restore its search, sort and facets later. The URL also retains the selected view.
+
+## Inspect a task
+
+Open a task from its run, agent assignment or task metrics. The task opens on its own page inside the fixed workspace frame. Its local address uses `/tasks/<run-id>/<task-id>`. Copy the full URL to reopen the task directly. Browser Back and Forward restore the preceding view, and **Back to run** opens its parent run. Start with the assigned file and current result. Review the visible change, its baseline and candidate evidence, then follow the ordered attempts. The factory records the provider, model and outcome when observed. A failed check can lead to a repair against the same acceptance criteria. Use the verification receipt and Git identity to locate the exact candidate. Missing or withheld file previews are labeled.
+
+The sidebar, header and rounded workspace frame stay in place while the working area scrolls through a long diff. On a phone, open the drawer to change destinations.
+
+The **Changes** tab shows the original and delivered file identity and a bounded unified diff. The UI can withhold a sensitive file or show a pending preview while work is in progress. **Execution** shows recorded attempts, provider, model, timestamps and lifecycle. **Verification** shows the checks, repairs, exact tree and receipt hashes available for this task. A skill-bound verifier can also report its expected and observed digests and result. Choose **Open task evidence** to inspect the project-scoped JSON.
+
+![A verified task showing the exact delivered file and bounded patch](../assets/workspace-task.png)
+
 ## What v0.2 verifies
 
 | Application requirement | Build path | Acceptance evidence |
@@ -33,9 +49,13 @@ The planner records its reason for choosing a profile and considered alternative
 
 ## Read the metrics
 
-Open **Metrics** and select a page. Insights summarizes work in the current project. SDD Flow shows progression through the factory, build outcomes and integration results. People SDD Activity shows recorded worker assignments and attempts. Non-SDD Activity reports whether an external work source exists. AI Usage sums token receipts and shows the share of attempts that reported usage. Dates are UTC. A missing receipt can lower coverage even when the displayed token total stays the same. Billing and human activity need their own data sources.
+Use the **Analytics** group in the sidebar. **Overview** summarizes current factory work. **Delivery** follows candidates through build checks and merge. **Tasks** breaks out attempts, closed worker seconds, tokens and reported USD by run and task. **Agents** groups observed execution by provider and model. **Usage & cost** shows token and price coverage. A token receipt can exist without a price. A missing price stays unavailable, while a recorded zero remains zero. USD is provider-reported usage and can differ from the invoice. Dates are UTC.
+
+Search and sort the task table to find expensive or repeated work, then open its run or task. Choose a UTC date range in the analytics header to scope dated activity. Current-state counts carry a current-state label. Use Table or Graph on comparable breakdowns to examine the same filtered records. Choose a measure when units differ. Available controls include run scope, text search and section-specific filters. Cmd/Ctrl+B collapses the sidebar to icons. Cmd/Ctrl+K opens command search. On mobile use the navigation drawer.
 
 ![Factory metrics in the operator workspace](../assets/workspace-metrics.png)
+
+[Analytics controls, time windows and cost examples](factory-analytics.md)
 
 ## Open the result
 
@@ -64,7 +84,7 @@ Start the workspace with the repository-scoped FACTORY_LOCAL_FORGE_TOKEN in its 
 
 ![Agents in the local workspace](../assets/workspace-agents.png)
 
-Open the navigation drawer on a phone to switch views. Scroll the page to reach later records and open a row for its details.
+Open the navigation drawer on a phone to switch views. Scroll the workspace pane to reach later records and open a row for its details.
 
 ![Mobile workspace](../assets/workspace-mobile.png)
 
