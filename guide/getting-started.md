@@ -2,7 +2,7 @@
 
 ## 1. Install for your account
 
-Use an ARM64 Mac or Linux machine with Git, curl and uv on your PATH. Run:
+Use an ARM64 Mac or Linux machine with Git and curl on your PATH. Run:
 
 ```sh
 curl -fsSL https://github.com/mikegorelikoff/unaware/releases/latest/download/install.sh | sh
