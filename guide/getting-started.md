@@ -34,4 +34,4 @@ Ask for the run ID, candidate tree and verification report. Match the reported c
 
 Ask “Where did you save my plan and delivery report?” Under the default layout, look for `_factory/runs/<id>/plan.toon`, `_factory/runtime` and the delivery directory named by the host. Open the report and follow its task links. If the host reports only that it wrote code, ask for the independent verification result and the exact Git tree.
 
-You can close a finished session and return to the same project later. In a fresh chat say “Find my rectangle run and show me its state, candidate and report.” [See the outputs from a real run](worked-example.md) · [Руководство на русском](start-in-russian.md)
+You can close a finished session and return to the same project later. In a fresh chat say “Find my rectangle run and show me its state, candidate and report.” [See the outputs from a real run](worked-example.md)

@@ -4,7 +4,7 @@ Give Codex or Claude Code an engineering objective and examples of what “corre
 
 ![Engineering work moves from an objective through execution and independent verification to a reviewable Git candidate.](../assets/factory-architecture.png)
 
-**First visit?** Start with [Your first run](getting-started.md). It takes you from the installer to inspecting a real Python file. [Начать на русском](start-in-russian.md).
+**First visit?** Start with [Your first run](getting-started.md). It takes you from the installer to inspecting a real Python file.
 
 | What are you trying to do? | Open this page |
 | --- | --- |
