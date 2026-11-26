@@ -52,4 +52,4 @@ A new chat can inspect a run ID and report which checks passed, which task is bl
 
 ## Documentation
 
-[Installation and agent setup](guide/install-and-agents.md) · [Factory analytics and cost](guide/factory-analytics.md) · [Checks and delivery](guide/verification.md) · [Troubleshooting](guide/faq.md) · [Releases](https://github.com/mikegorelikoff/unaware/releases)
+[Installation and agent setup](guide/install-and-agents.md) · [Factory analytics and cost](guide/factory-analytics.md) · [Checks and delivery](guide/verification.md) · [Package a web app and API](guide/package-a-product.md) · [Troubleshooting](guide/faq.md) · [Releases](https://github.com/mikegorelikoff/unaware/releases)

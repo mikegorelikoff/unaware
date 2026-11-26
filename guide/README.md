@@ -16,6 +16,7 @@ Give Codex or Claude Code an engineering objective and examples of what “corre
 | See what a successful run actually produced | [Worked example and evidence](worked-example.md) |
 | Return after an interruption, pause work or diagnose a wait | [Runs and recovery](runs-and-recovery.md) |
 | Review a change and decide whether to integrate it | [Verification and delivery](verification.md) |
+| Run a verified web app and API together | [Package a product for one host](package-a-product.md) |
 | Inspect the same state directly from a shell | [Operator CLI](operator-cli.md) |
 | Diagnose installation, provider or verification failures | [Troubleshooting](faq.md) |
 
