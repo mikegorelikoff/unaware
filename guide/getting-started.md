@@ -29,3 +29,9 @@ Keep the first change small enough that you can inspect the result yourself. If 
 Ask for the run ID, candidate tree and verification report. Match the reported cases to the examples you supplied. Save the run ID if you intend to return later.
 
 [How to review a candidate](verification.md) · [Resume in a new session](runs-and-recovery.md)
+
+## What should I see in my project?
+
+Ask “Where did you save my plan and delivery report?” Under the default layout, look for `_factory/runs/<id>/plan.toon`, `_factory/runtime` and the delivery directory named by the host. Open the report and follow its task links. If the host reports only that it wrote code, ask for the independent verification result and the exact Git tree.
+
+You can close a finished session and return to the same project later. In a fresh chat say “Find my rectangle run and show me its state, candidate and report.” [See the outputs from a real run](worked-example.md) · [Руководство на русском](start-in-russian.md)
