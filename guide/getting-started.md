@@ -8,7 +8,11 @@ Use an ARM64 Mac or Linux machine with Git and curl on your PATH. Run:
 curl -fsSL https://github.com/mikegorelikoff/unaware/releases/latest/download/install.sh | sh
 ```
 
-## 2. Open a project
+## 2. Choose your entry point
+
+To use the local web workspace, follow [Operate the factory in a browser](operator-workspace.md). It walks through giving the factory a product objective and choosing a stack automatically. For the chat-based function example, continue below.
+
+### Open a project
 
 Open a fresh Codex or Claude Code session in a Git repository that already has a commit. Use a host signed in to its provider. Send this as a chat message:
 

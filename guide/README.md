@@ -8,6 +8,7 @@ Give Codex or Claude Code an engineering objective and examples of what “corre
 
 | What are you trying to do? | Open this page |
 | --- | --- |
+| Give the factory work in a browser and watch its agents | [Operator workspace](operator-workspace.md) |
 | Understand who does the planning, execution and verification | [How the factory works](how-it-works.md) |
 | Install for yourself or your team and confirm the host sees it | [Installation and agents](install-and-agents.md) |
 | Give it an objective, set boundaries or hand work to someone | [What to say to the factory](operator-prompts.md) |

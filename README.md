@@ -15,7 +15,19 @@ On Apple silicon or ARM64 Linux, with Git and curl installed, run:
 curl -fsSL https://github.com/mikegorelikoff/unaware/releases/latest/download/install.sh | sh
 ```
 
-Open a **fresh Codex or Claude Code session** in a Git project and say:
+To give the factory work in your browser, initialize a project and launch its local workspace:
+
+```sh
+factory="$HOME/.software-factory/bin/unaware"
+"$factory" init ~/projects/my-product
+"$factory" ui --project ~/projects/my-product
+```
+
+Open **http://127.0.0.1:8844/** and choose **New objective**. Watch the stack decision, workers, application checks and merge status as the run progresses. [Operator workspace guide](guide/operator-workspace.md)
+
+![Runs in the local operator workspace](assets/workspace-runs.png)
+
+To use the chat interface, open a **fresh Codex or Claude Code session** in a Git project and say:
 
 ```text
 Activate software-factory
